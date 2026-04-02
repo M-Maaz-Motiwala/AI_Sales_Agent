@@ -1,0 +1,33 @@
+# FastAPI
+fastapi==0.115.6
+uvicorn
+python-multipart==0.0.20
+
+# LangChain (pinned compatible set – lightweight components only)
+langchain==0.2.17
+langchain-core==0.2.43
+langchain-community==0.2.19
+langchain-text-splitters==0.2.4
+langchain-huggingface==0.0.3
+hf_xet
+
+# Vector store
+faiss-cpu==1.13.0
+
+# Embeddings
+sentence-transformers==3.3.1
+
+# PDF parsing
+pdfplumber==0.11.4
+
+# Tokenizer
+tiktoken==0.8.0
+
+# LLM
+ollama==0.4.5
+
+# Utilities
+pydantic>=2.7,<3
+pydantic-settings>=2.4,<3
+
+dotenv

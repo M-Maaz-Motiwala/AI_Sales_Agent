@@ -1,0 +1,123 @@
+STRATISLINK TECHNOLOGIES: GLOBAL KNOWLEDGE BASE
+==============================================
+
+COMPANY OVERVIEW:
+StratisLink Technologies provides enterprise-grade SaaS for mission-critical industries. We prioritize data integrity, uptime, and user productivity.
+
+--- PRODUCT MASTER RECORD: PulseCare EMR ---
+
+[Product Overview]
+PulseCare EMR is a comprehensive clinical workstation designed for multi-specialty hospitals and urgent care networks. It prioritizes the 'Patient-Provider Encounter' by minimizing clicks and maximizing data visibility.
+
+[Key Features]
+- SmartChart AI: Ambient listening to draft SOAP notes in real-time.
+- Interoperability Engine: Native FHIR/HL7 support for labs/pharmacies.
+- Patient Portal 2.0: Secure gateway for scheduling and billing.
+- Dynamic Flowsheets: Longitudinal data views for chronic care.
+
+[Use Cases]
+- Emergency Rooms: Rapid intake and triage.
+- Specialty Clinics: Tailored templates for Cardiology and Pediatrics.
+- Telehealth: Native virtual visits within the patient chart.
+- Population Health: Analytics to identify at-risk patients.
+
+[Pricing & Plans]
+Standard: $299/provider/mo (Core EMR).
+Professional: $499/provider/mo (Includes AI).
+Enterprise: Custom (Multi-facility management).
+
+[Sales Narrative]
+PulseCare solves the 'Death by 1,000 Clicks' problem. Hospitals see a 22% increase in patient throughput and a major reduction in after-hours charting for doctors.
+
+[Objection Handling]
+Implementation Time: Parallel Migration strategy ensures 30-day go-live.
+Security: HIPAA, SOC2 Type II, and HITRUST certified.
+Cost: ROI achieved through 15% increase in charge capture accuracy.
+Training: Consumer-grade UI reduces training time by 60%.
+Legacy Support: 400+ pre-built integrations for labs and existing tech.
+
+[FAQs]
+- Cloud-based? Yes, AWS GovCloud.
+- Offline? Yes, local caching supported.
+- Billing? Integrated Stripe/Plaid.
+- Support? 24/7 for Pro/Enterprise levels.
+----------------------------------------
+
+--- PRODUCT MASTER RECORD: ApexPoint POS ---
+
+[Product Overview]
+ApexPoint is an edge-computing POS platform designed for retailers requiring absolute reliability. It bridges physical and digital retail effortlessly.
+
+[Key Features]
+- OmniSync Inventory: Real-time sync across stores and warehouses.
+- Offline Mode: Process credit cards without an internet connection.
+- Loyalty Engine: Built-in rewards and automated SMS marketing.
+- Analytics: Heatmaps of sales performance by hour and SKU.
+
+[Use Cases]
+- Boutique Retail: Tablet-based line-busting.
+- Franchises: Centralized management for unlimited locations.
+- Pop-up Events: High-speed deployment for markets.
+- Liquidation: Automated discounting based on shelf velocity.
+
+[Pricing & Plans]
+Core: $89/register/mo.
+Growth: $159/register/mo.
+Global: $299/register/mo (API + Multi-currency).
+
+[Sales Narrative]
+ApexPoint is a retail brain. It prevents lost sales during outages and maximizes repeat business via intelligent loyalty programs.
+
+[Objection Handling]
+Existing Hardware: Hardware-agnostic; runs on existing tablets.
+Fees: Bring Your Own Processor (BYOP) allowed.
+Internet Outages: Always-On tech stores data locally and syncs later.
+Setup: Concierge migration team handles inventory upload.
+Returns: Supports cross-location returns and auto-restocking.
+
+[FAQs]
+- Apple Pay? Yes, and contactless EMV.
+- Scheduling? Built-in staff time clock.
+- Owner App? ApexInsights for iOS/Android.
+- SKU Limit? Optimized for over 100,000 SKUs.
+----------------------------------------
+
+--- PRODUCT MASTER RECORD: NexusCore CRM ---
+
+[Product Overview]
+NexusCore is a Revenue Operations platform providing 360-degree visibility into the customer journey from lead to renewal.
+
+[Key Features]
+- Pipeline Intelligence: AI deal scoring and velocity tracking.
+- Workflow Automation: No-code builder for task management.
+- Email Sequencing: Native multi-channel outreach.
+- Revenue Attribution: Marketing spend linked to closed deals.
+
+[Use Cases]
+- SaaS Sales: Complex sales cycle management.
+- Real Estate: Inquiry tracking and automated nurturing.
+- Consulting: Resource allocation and pipeline visibility.
+- Customer Success: Health scoring and renewal reminders.
+
+[Pricing & Plans]
+Starter: $45/user/mo.
+Pro: $95/user/mo (AI + Automation).
+Enterprise: $175/user/mo (SSO + Security).
+
+[Sales Narrative]
+NexusCore provides Revenue Certainty. It tells you which deals will close this quarter and highlights the risks before they stall.
+
+[Objection Handling]
+vs Competitors: 40% lower TCO and significantly higher adoption rates.
+Manual Entry: Automated syncing with Email and Calendars.
+Size: Acts as an automated sales assistant for small teams.
+AI Value: Predicts deal slippage with 85% accuracy.
+Data Export: Full CSV and API portability on all tiers.
+
+[FAQs]
+- Sync? Full Office 365/Gmail bi-directional sync.
+- Contact Limits? Unlimited on all paid plans.
+- Customization? Drag-and-drop report and dashboard builder.
+- Mobile? iOS/Android apps with offline mode.
+----------------------------------------
+
